@@ -8,7 +8,7 @@ O aplicativo tem o seguinte **fluxo de navegação**:
 
 Para demostrar a construção dos componentes utilizados, fez-se uma arvore de Widgets para cada tela do aplicativo. 
 
-**[Widgets da Tela Splash:**
+**Widgets da Tela Splash:**
 <br/><br/>
 <img src="https://github.com/wellington16/AppFlutterFPA/blob/master/assets/splash.png" width="500">
 
