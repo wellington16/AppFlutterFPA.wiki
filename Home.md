@@ -3,10 +3,12 @@
 ## Objetivo
   O aplicativo tem como objetivo auxiliar pessoas idosas em caso de queda repentina, fazendo com que os órgãos e familiares sejam avisados sobre o ocorrido.
 
+O App tem atualmente acesso a um banco de dados em tempo real no firebase, Além disso, ele toca um som de sirene quando a tela de alerta é chamada e ainda tem os dados de acelerômetro capturados para posterior analise. Como o objetivo era aprendizagem prática de flutter e dart, não foram implementadas as funcionalidades que exigiriam demasiado tempo, tentou-se aprender o máximo de forma rápida.
+
 O aplicativo tem o seguinte **fluxo de navegação**:
 ![Fluxograma de Navegação](https://github.com/wellington16/AppFlutterFPA/blob/master/assets/navigation_app.png)
 
-Para demostrar a construção dos componentes utilizados, fez-se uma arvore de Widgets para cada tela do aplicativo. 
+Para demostrar a construção dos componentes utilizados, fez-se uma arvore de Widgets para cada tela do aplicativo. Vale lembrar que nas paginas de contatos, login e cadastro, na parte do "Padding" tem incluso o widget "Form".
 
 **Widgets da Tela Splash:**
 <br/><br/>
