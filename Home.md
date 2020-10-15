@@ -13,7 +13,7 @@ Como o objetivo era aprendizagem prática de Flutter e Dart, não foram implemen
 O aplicativo tem o seguinte **fluxo de navegação**:
 ![Fluxograma de Navegação](https://github.com/wellington16/AppFlutterFPA/blob/master/assets/navigation_app.png)
 
-Para demostrar a construção dos componentes utilizados, fez-se uma arvore de Widgets para cada tela do aplicativo. Vale lembrar que nas paginas de contatos, login e cadastro, na parte do "Padding" tem incluso o widget "Form".
+Para demostrar a construção dos componentes utilizados, fez-se uma arvore de Widgets para cada tela do aplicativo. Vale lembrar que, nas páginas de contato, login e cadastro, na parte do "Padding", tem incluso o widget "Form".
 
 **Widgets da Tela Splash:**
 <br/><br/>
