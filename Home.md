@@ -10,7 +10,7 @@ O App tem como recurso:
 
 Como o objetivo era aprendizagem prática de Flutter e Dart, não foram implementadas as funcionalidades que exigiriam demasiado tempo, tentou-se aprender o máximo de forma rápida. Os dados na parte de alerta os dados foram "mocados", pois não houve tempo hábil para a implementação dessa parte mais teórica do App.
 
-Para entender melhor o funcionamento do aplicativo, assista o vídeo clicando na imagem abaixo (Vídeo Fake)
+Para entender melhor o funcionamento do aplicativo, assista o vídeo clicando na imagem abaixo (Vídeo Fake, ainda vou adicionar)
 
 <div align="center">
   <a href="https://www.youtube.com/watch?v=5yLzZikS15k">
