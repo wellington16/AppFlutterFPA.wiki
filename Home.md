@@ -20,8 +20,8 @@ Para entender melhor o funcionamento do aplicativo, assista o vídeo clicando na
 
 
 O aplicativo tem o seguinte **fluxo de navegação**:
-![Fluxograma de Navegação](https://github.com/wellington16/AppFlutterFPA/blob/master/assets/navigation_app.png)
 
+<img src="https://github.com/wellington16/AppFlutterFPA/blob/master/assets/navigation_app.png" width="1800" >
 Para demostrar a construção dos componentes utilizados, fez-se uma arvore de Widgets para cada tela do aplicativo. Vale lembrar que, nas páginas de contato, login e cadastro, na parte do "Padding", tem incluso o widget "Form".
 
 **Widgets da Tela Splash:**
