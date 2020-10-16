@@ -8,7 +8,11 @@ O App tem como recurso:
 * Além disso, ele toca um som de sirene quando a tela de alerta é chamada; e
 * Ainda tem os dados de acelerômetro capturados para posterior análise.
 
-Como o objetivo era aprendizagem prática de Flutter e Dart, não foram implementadas as funcionalidades que exigiriam demasiado tempo, tentou-se aprender o máximo de forma rápida. Os dados na parte de alerta os dados foram "mocados", pois não houve tempo hábil para a implementação dessa parte mais teórica do App. 
+Como o objetivo era aprendizagem prática de Flutter e Dart, não foram implementadas as funcionalidades que exigiriam demasiado tempo, tentou-se aprender o máximo de forma rápida. Os dados na parte de alerta os dados foram "mocados", pois não houve tempo hábil para a implementação dessa parte mais teórica do App.
+
+
+[![Vídeo do App Caí Aqui!](https://github.com/wellington16/AppFlutterFPA/blob/master/assets/logo.jpg)](https://www.youtube.com/watch?v=2JrsqpqW2ng&feature=youtu.be "Video Title")
+
 
 O aplicativo tem o seguinte **fluxo de navegação**:
 ![Fluxograma de Navegação](https://github.com/wellington16/AppFlutterFPA/blob/master/assets/navigation_app.png)
